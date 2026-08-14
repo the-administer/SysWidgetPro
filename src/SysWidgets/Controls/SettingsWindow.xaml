@@ -1,0 +1,114 @@
+<Window x:Class="SysWidgets.Controls.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        mc:Ignorable="d"
+        Title="SysWidgets Settings"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        SizeToContent="Height"
+        Width="360"
+        WindowStartupLocation="CenterScreen"
+        Topmost="True"
+        FontFamily="{StaticResource Widget.Font}">
+    <Border Margin="16" Background="Transparent">
+        <Border x:Name="RootBorder"
+                CornerRadius="18"
+                Background="{DynamicResource Widget.Background}"
+                BorderBrush="{DynamicResource Widget.Border}"
+                BorderThickness="1">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="28" ShadowDepth="8" Direction="270" Opacity="0.42" Color="Black"/>
+            </Border.Effect>
+
+            <StackPanel Margin="20,16,20,20">
+
+                <!-- Header -->
+                <Grid MouseLeftButtonDown="Header_MouseLeftButtonDown" Cursor="SizeAll" Margin="0,0,0,4">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="SysWidgets" Foreground="{DynamicResource Widget.TextPrimary}" FontSize="15" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                    <Button Grid.Column="1" Style="{StaticResource IconButtonStyle}" Content="&#xE711;" Click="CloseButton_Click" ToolTip="Close"/>
+                </Grid>
+
+                <!-- Theme -->
+                <TextBlock Text="THEME" Style="{StaticResource SectionHeaderStyle}"/>
+                <WrapPanel x:Name="ThemePanel" Orientation="Horizontal"/>
+
+                <!-- Appearance -->
+                <TextBlock Text="APPEARANCE" Style="{StaticResource SectionHeaderStyle}"/>
+                <Grid Margin="0,0,0,2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Opacity" Foreground="{DynamicResource Widget.TextPrimary}" FontSize="12.5" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="OpacityValueText" Grid.Column="1" Text="100%" Foreground="{DynamicResource Widget.TextSecondary}" FontSize="11.5"/>
+                </Grid>
+                <Slider x:Name="OpacitySlider" Style="{StaticResource SlickSliderStyle}" Minimum="0.3" Maximum="1.0" Value="1.0"
+                        ValueChanged="OpacitySlider_ValueChanged" Margin="0,4,0,12"/>
+                <CheckBox x:Name="ShowBackgroundCheck" Content="Show themed background panel behind widgets"
+                          Style="{StaticResource SettingsCheckBoxStyle}" Checked="ShowBackgroundCheck_Changed" Unchecked="ShowBackgroundCheck_Changed"/>
+
+                <!-- Refresh intervals -->
+                <TextBlock Text="REFRESH INTERVAL" Style="{StaticResource SectionHeaderStyle}"/>
+
+                <Grid Margin="0,0,0,2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Disk Space" Foreground="{DynamicResource Widget.TextPrimary}" FontSize="12.5" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="DiskIntervalText" Grid.Column="1" Text="5s" Foreground="{DynamicResource Widget.TextSecondary}" FontSize="11.5"/>
+                </Grid>
+                <Slider x:Name="DiskIntervalSlider" Style="{StaticResource SlickSliderStyle}" Minimum="2" Maximum="30" Value="5"
+                        ValueChanged="DiskIntervalSlider_ValueChanged" Margin="0,4,0,12"/>
+
+                <Grid Margin="0,0,0,2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Network Speed" Foreground="{DynamicResource Widget.TextPrimary}" FontSize="12.5" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="NetworkIntervalText" Grid.Column="1" Text="1s" Foreground="{DynamicResource Widget.TextSecondary}" FontSize="11.5"/>
+                </Grid>
+                <Slider x:Name="NetworkIntervalSlider" Style="{StaticResource SlickSliderStyle}" Minimum="1" Maximum="10" Value="1"
+                        ValueChanged="NetworkIntervalSlider_ValueChanged" Margin="0,4,0,12"/>
+
+                <Grid Margin="0,0,0,2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="CPU &amp; Memory" Foreground="{DynamicResource Widget.TextPrimary}" FontSize="12.5" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="PerformanceIntervalText" Grid.Column="1" Text="1s" Foreground="{DynamicResource Widget.TextSecondary}" FontSize="11.5"/>
+                </Grid>
+                <Slider x:Name="PerformanceIntervalSlider" Style="{StaticResource SlickSliderStyle}" Minimum="1" Maximum="10" Value="1"
+                        ValueChanged="PerformanceIntervalSlider_ValueChanged" Margin="0,4,0,0"/>
+
+                <!-- Widgets -->
+                <TextBlock Text="WIDGETS" Style="{StaticResource SectionHeaderStyle}"/>
+                <CheckBox x:Name="DiskVisibleCheck" Content="Disk Space" Style="{StaticResource SettingsCheckBoxStyle}" Checked="WidgetVisibilityCheck_Changed" Unchecked="WidgetVisibilityCheck_Changed"/>
+                <CheckBox x:Name="NetworkVisibleCheck" Content="Network Speed" Style="{StaticResource SettingsCheckBoxStyle}" Checked="WidgetVisibilityCheck_Changed" Unchecked="WidgetVisibilityCheck_Changed"/>
+                <CheckBox x:Name="PerformanceVisibleCheck" Content="CPU &amp; Memory" Style="{StaticResource SettingsCheckBoxStyle}" Checked="WidgetVisibilityCheck_Changed" Unchecked="WidgetVisibilityCheck_Changed"/>
+
+                <!-- Startup -->
+                <TextBlock Text="STARTUP" Style="{StaticResource SectionHeaderStyle}"/>
+                <CheckBox x:Name="StartWithWindowsCheck" Content="Start with Windows" Style="{StaticResource SettingsCheckBoxStyle}" Checked="StartWithWindowsCheck_Changed" Unchecked="StartWithWindowsCheck_Changed"/>
+
+                <!-- Widgets board -->
+                <TextBlock Text="WINDOWS 11 WIDGETS BOARD" Style="{StaticResource SectionHeaderStyle}"/>
+                <TextBlock TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource Widget.TextSecondary}" Margin="0,0,0,8"
+                           Text="Windows only lets Store-signed widgets dock into the Win+W board, so SysWidgets can't be added there directly. As the closest alternative, this hotkey shows or hides every widget at once, like a personal widget board:"/>
+                <CheckBox x:Name="HotkeyCheck" Content="Enable Ctrl+Shift+W show/hide-all hotkey" Style="{StaticResource SettingsCheckBoxStyle}" Checked="HotkeyCheck_Changed" Unchecked="HotkeyCheck_Changed"/>
+
+            </StackPanel>
+        </Border>
+    </Border>
+</Window>

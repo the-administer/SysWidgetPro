@@ -1,0 +1,22 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="Theme.Marker">Nord</sys:String>
+
+    <Color x:Key="Widget.AcrylicTint">#C82E3440</Color>
+
+    <SolidColorBrush x:Key="Widget.Background" Color="#AC2E3440"/>
+    <SolidColorBrush x:Key="Widget.HeaderBackground" Color="#28ECEFF4"/>
+    <SolidColorBrush x:Key="Widget.Border" Color="#334C566A"/>
+    <SolidColorBrush x:Key="Widget.Accent" Color="#88C0D0"/>
+    <SolidColorBrush x:Key="Widget.AccentSoft" Color="#8FBCBB"/>
+    <SolidColorBrush x:Key="Widget.Upload" Color="#D08770"/>
+    <SolidColorBrush x:Key="Widget.Download" Color="#88C0D0"/>
+    <SolidColorBrush x:Key="Widget.TextPrimary" Color="#ECEFF4"/>
+    <SolidColorBrush x:Key="Widget.TextSecondary" Color="#B7C0D0"/>
+    <SolidColorBrush x:Key="Widget.TrackBackground" Color="#264C566A"/>
+    <SolidColorBrush x:Key="Widget.Danger" Color="#BF616A"/>
+    <SolidColorBrush x:Key="Widget.Success" Color="#A3BE8C"/>
+
+</ResourceDictionary>

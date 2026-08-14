@@ -1,0 +1,22 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="Theme.Marker">Light</sys:String>
+
+    <Color x:Key="Widget.AcrylicTint">#C8F5F6FA</Color>
+
+    <SolidColorBrush x:Key="Widget.Background" Color="#C8FFFFFF"/>
+    <SolidColorBrush x:Key="Widget.HeaderBackground" Color="#3A000000"/>
+    <SolidColorBrush x:Key="Widget.Border" Color="#22000000"/>
+    <SolidColorBrush x:Key="Widget.Accent" Color="#3D6BFF"/>
+    <SolidColorBrush x:Key="Widget.AccentSoft" Color="#00B0C8"/>
+    <SolidColorBrush x:Key="Widget.Upload" Color="#FF7A45"/>
+    <SolidColorBrush x:Key="Widget.Download" Color="#3D6BFF"/>
+    <SolidColorBrush x:Key="Widget.TextPrimary" Color="#1B1E2B"/>
+    <SolidColorBrush x:Key="Widget.TextSecondary" Color="#5B6178"/>
+    <SolidColorBrush x:Key="Widget.TrackBackground" Color="#14000000"/>
+    <SolidColorBrush x:Key="Widget.Danger" Color="#E4423F"/>
+    <SolidColorBrush x:Key="Widget.Success" Color="#1AA971"/>
+
+</ResourceDictionary>

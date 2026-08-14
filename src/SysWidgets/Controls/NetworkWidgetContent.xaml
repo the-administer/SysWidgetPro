@@ -1,0 +1,34 @@
+<UserControl x:Class="SysWidgets.Controls.NetworkWidgetContent"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d" Width="252">
+    <StackPanel>
+
+        <!-- Upload -->
+        <Grid Margin="0,0,0,4">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0" Text="&#9650;" FontSize="10" Foreground="{DynamicResource Widget.Upload}" VerticalAlignment="Center" Margin="0,0,6,0"/>
+            <TextBlock Grid.Column="0" Text="Upload" Foreground="{DynamicResource Widget.TextSecondary}" FontSize="11.5" Margin="14,0,0,0"/>
+            <TextBlock x:Name="UploadRateText" Grid.Column="1" Text="0 bps" Foreground="{DynamicResource Widget.TextPrimary}" FontWeight="SemiBold" FontSize="12.5" HorizontalAlignment="Right"/>
+        </Grid>
+        <Polyline x:Name="UploadSparkline" Stroke="{DynamicResource Widget.Upload}" StrokeThickness="1.6" Height="26" Width="210" HorizontalAlignment="Left" Margin="0,2,0,14" StrokeLineJoin="Round"/>
+
+        <!-- Download -->
+        <Grid Margin="0,0,0,4">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0" Text="&#9660;" FontSize="10" Foreground="{DynamicResource Widget.Download}" VerticalAlignment="Center" Margin="0,0,6,0"/>
+            <TextBlock Grid.Column="0" Text="Download" Foreground="{DynamicResource Widget.TextSecondary}" FontSize="11.5" Margin="14,0,0,0"/>
+            <TextBlock x:Name="DownloadRateText" Grid.Column="1" Text="0 bps" Foreground="{DynamicResource Widget.TextPrimary}" FontWeight="SemiBold" FontSize="12.5" HorizontalAlignment="Right"/>
+        </Grid>
+        <Polyline x:Name="DownloadSparkline" Stroke="{DynamicResource Widget.Download}" StrokeThickness="1.6" Height="26" Width="210" HorizontalAlignment="Left" Margin="0,2,0,0" StrokeLineJoin="Round"/>
+
+    </StackPanel>
+</UserControl>

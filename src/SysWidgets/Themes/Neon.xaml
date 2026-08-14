@@ -1,0 +1,22 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="Theme.Marker">Neon</sys:String>
+
+    <Color x:Key="Widget.AcrylicTint">#D40B0014</Color>
+
+    <SolidColorBrush x:Key="Widget.Background" Color="#B00B0018"/>
+    <SolidColorBrush x:Key="Widget.HeaderBackground" Color="#2AFF2FD8"/>
+    <SolidColorBrush x:Key="Widget.Border" Color="#40FF2FD8"/>
+    <SolidColorBrush x:Key="Widget.Accent" Color="#FF2FD8"/>
+    <SolidColorBrush x:Key="Widget.AccentSoft" Color="#00E5FF"/>
+    <SolidColorBrush x:Key="Widget.Upload" Color="#FF2FD8"/>
+    <SolidColorBrush x:Key="Widget.Download" Color="#00E5FF"/>
+    <SolidColorBrush x:Key="Widget.TextPrimary" Color="#F5F0FF"/>
+    <SolidColorBrush x:Key="Widget.TextSecondary" Color="#B79CE0"/>
+    <SolidColorBrush x:Key="Widget.TrackBackground" Color="#22FF2FD8"/>
+    <SolidColorBrush x:Key="Widget.Danger" Color="#FF3D6E"/>
+    <SolidColorBrush x:Key="Widget.Success" Color="#39FF9E"/>
+
+</ResourceDictionary>
