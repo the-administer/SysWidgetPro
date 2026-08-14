@@ -4,7 +4,7 @@
 
 Your desktop shouldn't need a Task Manager tab open just to check if you're about to run out of disk space, or whether that download is actually moving. SysWidgetPro drops beautiful, glanceable, glass-like widgets straight onto your desktop — no clutter, no chrome, just clean live data that looks like it belongs in Windows 11.
 
-![SysWidgetPro screenshot](docs/screenshot.png)
+![SysWidgetPro screenshot](docs/screenshot.jpg)
 
 ## Why you'll like it
 
