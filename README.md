@@ -67,6 +67,8 @@ SysWidgetPro is free and open source. If it saved you a trip to Task Manager, co
 
 [![Donate with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?business=sebastian.tari.m@gmail.com&currency_code=USD&item_name=Support+SysWidgetPro+development)
 
+[![Donate with PayPal](docs/qrcode.png))
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
